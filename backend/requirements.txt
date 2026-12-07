@@ -1,7 +1,7 @@
-fastapi>=0.165.0,<1
-uvicorn[standard]>=0.54.0,<0.55
+fastapi>=0.165.1,<1
+uvicorn[standard]>=0.55.0,<0.56
 python-multipart>=0.0.34,<0.0.35
 pillow>=13.0.0,<14
 numpy==2.5.5
 opencv-python>=5.1.0.95,<5.2
-paddleocr==3.7.0
+paddleocr==3.8.0
